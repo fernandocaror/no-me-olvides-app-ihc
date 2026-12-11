@@ -1,0 +1,50 @@
+BITACORA DE USABILIDAD Y METRICAS UX - UNIDAD 3
+Aplicacion movil: "No me olvides"
+Integrantes: Fernando Caro Riffo y Andres Valenzuela Villablanca
+------------------------------------------------------
+    BITACORA DE HALLAZGOS
+------------------------------
+Participaron tres personas y se evaluaron tres tareas por participante, con un total de nueve intentos.
+
+    P1 (Trabajadora) | Flujo completo (Tareas 1, 2 y 3; hallazgo en Tarea 3)
+    Hallazgo: Completo las tres tareas sin ayuda. Activo la campana dentro de la lista, pero al volver a Inicio no vio un indicador de alarma activa y noto que en Ajustes la hora es general y no especifica para cada destino.
+    Evidencia: "Active la campana en Trabajo, pero en Inicio no se ve si quedo puesta y en Ajustes la hora es general, no para cada destino".
+    Severidad preliminar: Baja.
+
+    P2 (Trabajador) | Flujo completo (Tareas 1, 2 y 3)
+    Hallazgo: No se registraron dificultades durante la sesion. Oculto el paraguas y completo la lista de forma directa.
+    Evidencia: Ejecucion continua de las tres tareas en 19 segundos, sin pausas ni consultas.
+    Severidad preliminar: Sin problema.
+
+    P3 (Nino de 6 anos) | Flujo adaptado (Tareas 1, 2 y 3)
+    Hallazgo: No se registraron dificultades durante la sesion. Selecciono el destino, reconocio los iconos, marco los objetos y reviso el cierre sin ayuda.
+    Evidencia: Seleccion de destino, reconocimiento de iconos, marcado de objetos y revision del cierre sin ayuda.
+    Severidad preliminar: Sin problema.
+
+Sintesis de la prueba:
+Las tres personas completaron las tareas asignadas sin ayuda. El unico problema observado durante las sesiones fue senalado por P1, quien indico que la alarma activada desde la lista no se identifica en Inicio y que la hora de Ajustes es general, en lugar de estar asociada a cada destino. Completar las tareas sin ayuda no significa que no existan aspectos por mejorar; por eso, este comentario tambien se considera dentro del analisis.
+----------------------------------------------------------------------
+    METRICAS DE USABILIDAD Y EXPERIENCIA DE USUARIO
+-------------------------------------------------
+    Tasa de exito (eficacia):
+    Formula: (Tareas completadas sin ayuda / Total de intentos) x 100.
+    Resultado: 100 % (9 de 9 intentos completados sin ayuda).
+
+    Tiempo en tarea (eficiencia):
+    Definicion: Tiempo total registrado para completar el flujo de las tres tareas asignadas a cada participante (recorrido completo en P1 y P2; secuencia adaptada de tres tareas en P3).
+    Resultado: 24,3 segundos de promedio (minimo: 14 segundos; maximo: 40 segundos).
+
+    SEQ - Single Ease Question (facilidad percibida):
+    Escala: 1 (muy dificil) a 7 (muy facil), aplicada al finalizar las tareas.
+    Resultado: Promedio de 6,33 sobre 7.
+
+Desglose por participante:
+
+    P1 (Trabajadora): 3 de 3 tareas sin ayuda | 14 segundos | SEQ: 6.
+
+    P2 (Trabajador): 3 de 3 tareas sin ayuda | 19 segundos | SEQ: 7.
+
+    P3 (Nino de 6 anos): 3 de 3 tareas sin ayuda | 40 segundos | SEQ: 6.
+----------------------------------------------
+Alcance de la muestra:
+La evaluacion se realizo con tres participantes, por lo que sus resultados sirven para reconocer tendencias y oportunidades de mejora en el prototipo. Debido al tamano y las caracteristicas de la muestra, no corresponde generalizar estos resultados a todas las personas que podrian utilizar la aplicacion. Asimismo, un puntaje SEQ alto y el 100 % de exito no anulan las oportunidades de mejora detectadas en la sesion de P1 ni en las inspecciones heuristicas y de accesibilidad.

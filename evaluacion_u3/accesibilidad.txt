@@ -1,0 +1,32 @@
+EVALUACION DE ACCESIBILIDAD - UNIDAD 3
+Aplicacion movil: "No me olvides"
+Referencias: WCAG 2.2, nivel AA (W3C, 2023) e ISO 9241-171:2025 (ISO, 2025)
+Integrantes: Fernando Caro Riffo y Andres Valenzuela Villablanca
+--------------------------------------------------------------
+    REVISION DE CONTRASTE DE COLOR
+-----------------------------------
+Principio relacionado: Perceptible.
+
+    [A-01] El verde de marcado (#16A34A) alcanza un contraste de 3,30:1 sobre blanco (#FFFFFF) y 3,15:1 sobre gris claro (#F8FAFC). Estos valores superan el minimo de 3:1 para elementos graficos no textuales, pero no alcanzan el minimo de 4,5:1 requerido para texto normal segun WCAG 2.2, nivel AA.
+
+    Validacion de otros colores:
+    El azul (#2563EB) alcanza 5,17:1 sobre blanco y 4,94:1 sobre gris claro. El gris secundario (#64748B) alcanza 4,76:1 sobre blanco y 4,55:1 sobre gris claro. Ambos cumplen el minimo de 4,5:1 para texto normal en los fondos evaluados.
+
+    Correccion propuesta:
+    Reemplazar el verde #16A34A por #15803D cuando se utilice en textos y etiquetas. El nuevo color alcanza 5,02:1 sobre blanco y 4,79:1 sobre gris claro, por lo que cumple el minimo de 4,5:1 para texto normal en ambos fondos. El color #16A34A puede mantenerse en elementos graficos no textuales cuando corresponda.
+-----------------------------------------------------------
+    NAVEGACION POR TECLADO, FOCO Y ETIQUETAS
+----------------------------------------------
+Principios relacionados: Operable y Robusto.
+
+    [A-02] Se realizo un recorrido manual con la tecla Tab sobre el prototipo:
+    Inicio -> barra superior (media luna y ajustes) -> tarjetas de destino -> dentro de la lista: volver -> campana -> lapiz -> objetos de la lista -> "+ Agregar objeto".
+
+    Hallazgo:
+    El orden de recorrido observado es logico. Sin embargo, los botones representados solamente con iconos, como el ojo, el lapiz, la campana y la media luna, necesitan un indicador de foco visible y etiquetas descriptivas para que su funcion pueda identificarse con mayor facilidad.
+
+    Correccion propuesta:
+    Incorporar nombres o etiquetas accesibles en los botones de icono (por ejemplo, aria-label o contentDescription, segun la tecnologia utilizada) y un indicador de foco visible con contraste suficiente.
+------------------------------------------------------
+Alcance de la revision:
+Esta actividad corresponde a una inspeccion manual del prototipo. No se registro una prueba especifica con lectores de pantalla TalkBack o VoiceOver. Por lo tanto, la compatibilidad con estas herramientas debera comprobarse posteriormente en la aplicacion implementada. Los resultados de contraste corresponden a los colores y fondos indicados en este documento.
