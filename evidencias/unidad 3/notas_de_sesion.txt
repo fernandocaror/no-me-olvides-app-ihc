@@ -1,0 +1,57 @@
+REGISTRO ANONIMIZADO DE SESIONES DE PRUEBA - UNIDAD 3
+Aplicación móvil: "No me olvides"
+Modalidad: Prueba presencial moderada con observación directa, pensamiento en voz alta (think-aloud) y cuestionario SEQ
+
+Nota de privacidad:
+Los consentimientos informados firmados, incluida la autorización del 
+adulto responsable de P3, se resguardan de forma privada y fuera del 
+repositorio público para proteger los datos personales de los participantes
+---------------------------------------------------------------
+PARTICIPANTE 1 (P1)
+---------------------
+Perfil: Trabajadora adulta con rutina matutina apresurada
+
+- Tarea 1 (Seleccionar destino): Completada sin ayuda
+- Tarea 2 (Ocultar "Paraguas" y completar lista): Completada sin ayuda
+- Tarea 3 (Revisar o configurar recordatorio): Completada sin ayuda. 
+- Activó la campana dentro de la lista, pero al volver a Inicio notó 
+que no aparecía un indicador de alarma activa y que en Ajustes la hora 
+era general y no específica para cada destino
+
+Comentario registrado: "Activé la campana en Trabajo, pero en Inicio 
+no se ve si quedó puesta y en Ajustes la hora es general, no para cada destino"
+Tareas completadas sin ayuda: 3 de 3
+Tiempo total del flujo: 14 segundos
+Puntaje SEQ (escala de 1 a 7): 6
+Severidad preliminar del hallazgo: Baja
+
+----------------------------------------------------------------
+PARTICIPANTE 2 (P2)
+-----------------------
+Perfil: Trabajador adulto con rutina matutina apresurada
+
+- Tarea 1 (Seleccionar destino): Completada sin ayuda
+- Tarea 2 (Ocultar "Paraguas" y completar lista): Completada sin ayuda
+- Tarea 3 (Revisar o configurar recordatorio): Completada sin ayuda
+
+Observación registrada: Ejecución continua de las tres tareas en 19 segundos, 
+sin pausas ni consultas
+Tareas completadas sin ayuda: 3 de 3
+Tiempo total del flujo: 19 segundos
+Puntaje SEQ (escala de 1 a 7): 7
+Severidad preliminar: Sin problema
+
+----------------------------------------------------------------
+PARTICIPANTE 3 (P3)
+-----------------------
+Perfil: Niño de 6 años, con consentimiento informado otorgado por su adulto responsable
+
+- Tarea 1 (Seleccionar destino): Completada sin ayuda
+- Tarea 2 (Marcar objetos de la lista): Completada sin ayuda
+- Tarea 3 (Revisar la lista completada y volver al inicio o confirmación): Completada sin ayuda
+
+Observación registrada: Seleccionó el destino, reconoció los iconos, marcó los objetos y revisó el cierre sin ayuda
+Tareas completadas sin ayuda: 3 de 3
+Tiempo total del flujo: 40 segundos
+Puntaje SEQ (escala de 1 a 7): 6
+Severidad preliminar: Sin problema
