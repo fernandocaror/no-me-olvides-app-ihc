@@ -1,0 +1,82 @@
+ANÁLISIS, PRIORIZACIÓN Y PROPUESTA DE REDISEÑO - UNIDAD 3
+Aplicación móvil: "No me olvides"
+Integrantes: Fernando Caro Riffo y Andrés Valenzuela Villablanca
+
+1. SÍNTESIS CUALITATIVA Y CUANTITATIVA
+-----------------------------------------------------------------
+
+Hallazgos de las pruebas con participantes:
+El único problema señalado durante las sesiones fue el de P1, quien indicó que la alarma activada desde la lista no aparece identificada en Inicio y que la hora de Ajustes es general, no específica para cada destino. P2 y P3 completaron las tareas sin que se registraran dificultades.
+
+Hallazgos de las inspecciones:
+La evaluación heurística identificó cinco aspectos por mejorar: falta de información y opción para deshacer al ocultar objetos (H-01 y H-02), falta de cambio visual del lápiz al activar la edición (H-03), ausencia de validaciones al ingresar nombres (H-04) y pérdida de jerarquía visual en listas extensas (H-05). La revisión de accesibilidad identificó ajustes necesarios en el contraste de color (A-01) y en el foco y las etiquetas de los botones representados por iconos (A-02).
+
+Oportunidad de mejora complementaria:
+La transición visual antes de mostrar la confirmación final se mantiene como una propuesta del equipo para mejorar la presentación del cierre. No fue registrada como una dificultad por los participantes ni como un hallazgo de la evaluación heurística.
+
+Lectura cuantitativa:
+La tasa de éxito fue de 100 % (9 de 9 tareas completadas sin ayuda). El tiempo promedio del flujo completo fue de 24,3 segundos, con registros entre 14 y 40 segundos. La puntuación SEQ promedio fue de 6,33 sobre 7. Estos resultados muestran que las tres personas pudieron completar las tareas de forma autónoma y que la facilidad percibida fue favorable. Sin embargo, la muestra de tres participantes es exploratoria y no permite generalizar los resultados.
+
+2. MATRIZ DE PRIORIZACIÓN
+-----------------------------------------------------------------
+
+Criterio:
+La frecuencia se informa únicamente para los problemas que aparecieron durante las pruebas con participantes: alta (2 o más participantes), media (1 participante) y nula (0 de 3). Cuando un hallazgo proviene de una inspección heurística o de accesibilidad y no de las sesiones con participantes, se indica "No aplica", en lugar de asignarle una frecuencia de cero.
+
+Prioridad 1 | Hallazgos H-01 y H-02
+Severidad: H-01 = 3 (mayor); H-02 = 2 (menor).
+Frecuencia en pruebas con participantes: No aplica; provienen de la evaluación heurística.
+Hallazgo: Al ocultar un objeto no aparece un aviso claro ni un contador actualizado, y tampoco existe una opción inmediata para deshacer la acción.
+Fundamento: Se prioriza porque afecta la claridad del estado de la lista y la posibilidad de recuperar una acción accidental.
+
+Prioridad 2 | Problema del recordatorio señalado por P1
+Severidad preliminar: Baja.
+Frecuencia: Media (1 de 3 participantes).
+Hallazgo: La alarma activada desde la lista no se identifica en Inicio y la hora de Ajustes es general, no específica para cada destino.
+Fundamento: Fue el único problema mencionado directamente durante las sesiones y puede generar dudas sobre el estado de los recordatorios.
+
+Prioridad 3 | Hallazgo H-03
+Severidad: 2 (menor).
+Frecuencia en pruebas con participantes: No aplica; proviene de la evaluación heurística.
+Hallazgo: El lápiz no cambia visualmente para indicar que el modo de edición está activo.
+Fundamento: Un cambio visual claro ayudaría a reconocer el estado actual del control y mantendría la consistencia de la interfaz.
+
+Prioridad 4 | Hallazgos A-01 y A-02
+Severidad: No se asignó una puntuación numérica en la inspección.
+Frecuencia en pruebas con participantes: No aplica; provienen de la revisión de accesibilidad.
+Hallazgo: El verde original no alcanza el contraste requerido para texto normal y algunos botones representados solo por iconos necesitan etiquetas accesibles y un indicador de foco visible.
+Fundamento: Se incluyen para mejorar la lectura y facilitar el reconocimiento de los controles. La compatibilidad con lectores de pantalla deberá comprobarse en la aplicación implementada.
+
+Prioridad 5 | Hallazgo H-04
+Severidad: 2 (menor).
+Frecuencia en pruebas con participantes: No aplica; proviene de la evaluación heurística.
+Hallazgo: No se observan validaciones para evitar nombres vacíos o elementos repetidos al crear destinos u objetos.
+Fundamento: Estas validaciones ayudarían a prevenir errores al ingresar información.
+
+Prioridad 6 | Hallazgo H-05
+Severidad: 1 (cosmético).
+Frecuencia en pruebas con participantes: No aplica; proviene de la evaluación heurística.
+Hallazgo: En listas extensas, el indicador de progreso y el botón "+ Agregar objeto" pueden perder jerarquía visual al desplazarse.
+Fundamento: Se considera un ajuste visual secundario, que puede abordarse después de los problemas de mayor impacto.
+
+3. PROPUESTA DE REDISEÑO E ITERACIÓN
+-----------------------------------------------------------------
+
+Se mantienen las cuatro pantallas principales y el objetivo de no superar dos toques para las acciones principales.
+
+1) Ocultar un objeto por hoy y mostrar el estado de la lista (Prioridad 1):
+Al tocar el icono del ojo, por ejemplo en "Paraguas", la fila se atenúa y pasa a una sección desplegable llamada "Ocultos por hoy (1)". El contador superior se actualiza para reflejar los elementos que se deben revisar ese día. Además, aparece durante cuatro segundos una barra inferior con el mensaje "Objeto oculto solo por hoy - Deshacer", para recuperar el elemento si se seleccionó por error. Este cambio responde a los hallazgos H-01 y H-02.
+
+2) Mejorar la información de los recordatorios (Prioridad 2):
+Al activar la campana dentro de una lista, la tarjeta correspondiente en Inicio muestra un indicador visible de que el recordatorio está activo. También se debe aclarar en Ajustes si la hora corresponde a una configuración general o a un horario específico de cada destino. Esta propuesta responde al comentario registrado por P1.
+
+3) Mostrar el estado del modo de edición (Prioridad 3):
+Al activar el lápiz, el icono cambia a un estado visual distinto y muestra una etiqueta como "Listo". Así, la persona puede reconocer cuándo el modo de edición está activo. Esta propuesta responde al hallazgo H-03.
+
+4) Mejorar la accesibilidad (Prioridad 4):
+Se propone utilizar #15803D en textos y etiquetas sobre los fondos evaluados, incorporar nombres accesibles a los botones representados por iconos y mostrar un indicador de foco visible. La compatibilidad con lectores de pantalla deberá verificarse cuando exista una versión implementada de la aplicación.
+
+Mejora complementaria del cierre:
+Como ajuste adicional de presentación, se propone que, al marcar el último objeto pendiente, la barra de progreso complete su recorrido durante aproximadamente 0,6 segundos antes de mostrar "¡Todo en orden!". Se conservará el botón "Revisar la lista". Esta idea se considera una mejora complementaria del equipo y no un problema observado durante las sesiones.
+
+Las propuestas anteriores buscan mantener una interacción sencilla y entregar información más clara sobre las acciones realizadas, sin cambiar la estructura general de la aplicación.
